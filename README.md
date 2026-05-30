@@ -18,7 +18,7 @@ Sistema de autenticación seguro con JWT y Refresh Tokens implementado en Node.j
 ## Instalación
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/zeb064/jwt-auth-demo
 cd jwt-auth-demo
 npm install
 ```
